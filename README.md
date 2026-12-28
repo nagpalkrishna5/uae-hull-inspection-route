@@ -40,4 +40,4 @@ One dive company, one ship, one survey. The divers do their normal job and an Ey
 
 Based on public sources from December 2026, linked on the page. None of the companies has been contacted.
 
-By Krishna Nagpal. Independent work, not affiliated with EyeROV.
+By Krishna. Independent work, not affiliated with EyeROV.

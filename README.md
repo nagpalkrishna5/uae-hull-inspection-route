@@ -28,7 +28,7 @@ One dive company, one ship, one survey. The divers do their normal job and an Ey
 
 ## Full page
 
-Download the repo (Code, then Download ZIP) and open `index.html`. Nothing to install.
+**Live page:** https://nagpalkrishna5.github.io/uae-hull-inspection-route/
 
 ![The full page](page.png)
 
